@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon"
+    "dev": "node init && nodemon"
   },
   "prisma": {
     "seed": "ts-node prisma/seed.ts"
@@ -30,6 +30,7 @@
     "morgan": "^1.10.0",
     "mssql": "^11.0.1",
     "multer": "1.4.5-lts.2",
+    "node-fetch": "^3.3.2",
     "nodemailer": "^6.10.0",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
